@@ -2,6 +2,6 @@ Here is a extra documentation about **Winged Edge** and configurations or theory
 
 See the pages below:
 
-- [Winged Edge: The Pyramid structure](../Winged-Edge)
+- [[Winged Edge: The Pyramid structure|Winged-Edge]]
 
 
